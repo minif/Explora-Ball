@@ -161,7 +161,7 @@
 			tilt.updateInterval = 0;
 			[[mainMenuButtons objectAtIndex:8] configureVisual:0 offsetX:4 offsetY:1];
 		} else {
-			tilt.updateInterval = 1/30;
+			tilt.updateInterval = 1.0/30.0;
 			[[mainMenuButtons objectAtIndex:8] configureVisual:0 offsetX:6 offsetY:3];
 		}
 		touchControls=save.touchControls;
@@ -576,7 +576,7 @@
 								[sfx playLastSFX];
 								[[mainMenuButtons objectAtIndex:8] configureVisual:0 offsetX:4 offsetY:1];
 							} else {
-								tilt.updateInterval = 1/30;
+								tilt.updateInterval = 1.0/30.0;
 								[[mainMenuButtons objectAtIndex:8] configureVisual:0 offsetX:6 offsetY:3];
 							}
 							save.touchControls = touchControls;
